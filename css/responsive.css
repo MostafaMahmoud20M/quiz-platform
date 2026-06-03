@@ -1,0 +1,40 @@
+
+
+@media(max-width: 900px){
+
+    .quiz-layout{
+
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar{
+        order: -1;
+    }
+
+}
+
+
+
+@media(max-width: 600px){
+
+    nav ul{
+        flex-direction: column;
+    }
+
+    .answers-grid{
+        flex-direction: column;
+    }
+
+    .answers-grid label{
+        flex: 1 1 100%;
+    }
+
+    .quiz-buttons{
+        flex-direction: column;
+    }
+
+    table{
+        font-size: 14px;
+    }
+
+}

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interactive Quiz Platform</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+
+    <header>
+
+        <h1>Interactive Quiz Platform</h1>
+
+        <nav>
+            <ul>
+                <li><a href="#quiz-section">Quiz</a></li>
+                <li><a href="#leaderboard-section">Leaderboard</a></li>
+                <li><a href="#history-section">History</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+    <main class="quiz-layout">
+
+
+        <section id="quiz-section" class="quiz-container">
+
+            <h2>Quiz Questions</h2>
+
+            <!-- CATEGORY FILTER -->
+            <div class="category-selection">
+
+                <label for="category">Choose Category:</label>
+
+                <select id="category">
+                    <option value="all">All</option>
+                    <option value="html">HTML</option>
+                    <option value="css">CSS</option>
+                    <option value="javascript">JavaScript</option>
+                </select>
+
+            </div>
+
+            <!-- QUIZ FORM -->
+            <form id="quiz-form">
+
+                <!-- QUESTION BLOCK -->
+                <fieldset class="question-block">
+
+                    <legend>Question 1</legend>
+
+                    <p>
+                        What does HTML stand for?
+                    </p>
+
+                    <!-- FLEXBOX ANSWERS -->
+                    <div class="answers-grid">
+
+                        <label>
+                            <input 
+                                type="radio" 
+                                name="q1" 
+                                value="A"
+                            >
+                            Hyper Text Markup Language
+                        </label>
+
+                        <label>
+                            <input 
+                                type="radio" 
+                                name="q1" 
+                                value="B"
+                            >
+                            High Transfer Machine Language
+                        </label>
+
+                        <label>
+                            <input 
+                                type="radio" 
+                                name="q1" 
+                                value="C"
+                            >
+                            Home Tool Markup Language
+                        </label>
+
+                        <label>
+                            <input 
+                                type="radio" 
+                                name="q1" 
+                                value="D"
+                            >
+                            Hyperlink Text Management Language
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+                <!-- TRUE / FALSE QUESTION -->
+                <fieldset class="question-block">
+
+                    <legend>Question 2</legend>
+
+                    <p>
+                        CSS is used for styling web pages.
+                    </p>
+
+                    <div class="answers-grid">
+
+                        <label>
+                            <input 
+                                type="radio" 
+                                name="q2" 
+                                value="true"
+                            >
+                            True
+                        </label>
+
+                        <label>
+                            <input 
+                                type="radio" 
+                                name="q2" 
+                                value="false"
+                            >
+                            False
+                        </label>
+
+                    </div>
+
+                </fieldset>
+
+                <!-- FILL BLANK QUESTION -->
+                <fieldset class="question-block">
+
+                    <legend>Question 3</legend>
+
+                    <p>
+                        JavaScript is mainly used for __________ web pages.
+                    </p>
+
+                    <input 
+                        type="text"
+                        name="q3"
+                        placeholder="Enter your answer"
+                    >
+
+                </fieldset>
+
+                <!-- BUTTONS -->
+                <div class="quiz-buttons">
+
+                    <button type="button" id="prev-btn">
+                        Previous
+                    </button>
+
+                    <button type="button" id="next-btn">
+                        Next
+                    </button>
+
+                    <button type="submit" id="submit-btn">
+                        Submit Quiz
+                    </button>
+
+                </div>
+
+            </form>
+
+        </section>
+
+        <aside class="sidebar">
+
+            <h2>Score Tracker</h2>
+
+            <div class="score-box">
+
+                <p>
+                    Score:
+                    <span id="score">0</span>
+                </p>
+
+                <p>
+                    Question:
+                    <span id="current-question">
+                        1
+                    </span>
+                </p>
+
+            </div>
+
+            <div class="progress-box">
+
+                <h3>Progress</h3>
+
+                <progress 
+                    id="quiz-progress"
+                    value="0"
+                    max="100"
+                >
+                </progress>
+
+            </div>
+
+        </aside>
+
+    </main>
+
+    <section id="leaderboard-section">
+
+        <h2>Leaderboard</h2>
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Rank</th>
+                    <th>Username</th>
+                    <th>Category</th>
+                    <th>Score</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="leaderboard-body">
+
+                <tr>
+                    <td>1</td>
+                    <td>Mostafa</td>
+                    <td>JavaScript</td>
+                    <td>95</td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+ 
+    <section id="history-section">
+
+        <h2>Quiz History</h2>
+
+        <ul id="history-list">
+
+            <li>
+                HTML Quiz - Score: 80%
+            </li>
+
+            <li>
+                CSS Quiz - Score: 90%
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <script src="js/quizEngine.js"></script>
+    <script src="js/app.js"></script>
+
+</body>
+</html>
